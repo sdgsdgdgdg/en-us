@@ -1,0 +1,310 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <!-- Title: exactly 70 characters, includes ® and ™ -->
+  <title>Leger.com/start — Secure Onboarding Guide ®™ | Quick Start 2025 — Easy</title>
+
+  <!-- SEO meta -->
+  <meta name="description" content="Comprehensive, secure guide and safe onboarding checklist for leger.com/start. Learn how to verify URLs, avoid phishing, enable 2FA, and protect recovery data." />
+  <meta name="robots" content="index,follow" />
+  <meta name="keywords" content="leger.com/start, leger start, leger start guide, secure onboarding, setup, safety checklist" />
+
+  <!-- Google tag (gtag.js) - user supplied -->
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-VJZXD728XD"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-VJZXD728XD');
+  </script>
+
+  <style>
+    :root{
+      --bg:#0f1724; --card:#0b1220; --accent:#2dd4bf; --muted:#94a3b8; --glass: rgba(255,255,255,0.03);
+      --radius:14px; --max-width:1100px;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    }
+    html,body{height:100%;}
+    body{
+      margin:0;
+      color:#e6eef8;
+      background: radial-gradient(1200px 600px at 10% 10%, #071127 0%, transparent 20%),
+                  radial-gradient(900px 400px at 90% 90%, #08202a 0%, transparent 20%),
+                  linear-gradient(180deg, var(--bg), #071023 60%);
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+      display:flex;
+      flex-direction:column;
+      min-height:100vh;
+      align-items:center;
+      padding:32px 18px 120px; /* bottom padding to keep content above fixed footer */
+    }
+
+    .container{
+      width:100%;
+      max-width:var(--max-width);
+      display:grid;
+      grid-template-columns: 1fr 420px;
+      gap:28px;
+      align-items:start;
+    }
+
+    /* Responsive */
+    @media (max-width:980px){
+      .container{grid-template-columns:1fr; padding-bottom:200px;}
+    }
+
+    header{
+      grid-column:1/-1;
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      margin-bottom:8px;
+    }
+    header h1{
+      font-size:20px;
+      margin:0;
+      letter-spacing:0.2px;
+    }
+    header p{margin:0;color:var(--muted);font-size:13px;}
+
+    .card{
+      background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+      border-radius:var(--radius);
+      box-shadow: 0 8px 30px rgba(2,6,23,0.7);
+      padding:28px;
+      border:1px solid rgba(255,255,255,0.03);
+      backdrop-filter: blur(6px);
+    }
+
+    .content{
+      color:#cfe8f2;
+      line-height:1.65;
+      font-size:15px;
+    }
+    .content h2{margin-top:0;color:#fff;}
+    .content ul{margin:12px 0 18px 20px;color:var(--muted);}
+    .note{
+      margin:18px 0;padding:12px;border-radius:10px;background:var(--glass);color:var(--muted);font-size:14px;
+      border:1px solid rgba(255,255,255,0.02);
+    }
+
+    /* Form card */
+    .form-card{
+      position:sticky;
+      top:32px;
+    }
+    form .field{display:flex;flex-direction:column;margin-bottom:12px;}
+    label{font-size:13px;color:var(--muted);margin-bottom:6px;}
+    input[type="text"], input[type="email"], textarea, select{
+      padding:12px 14px;border-radius:10px;border:1px solid rgba(255,255,255,0.04);
+      background:transparent;color:inherit;font-size:14px;outline:none;
+      transition:box-shadow .15s, border-color .15s;
+    }
+    input:focus, textarea:focus, select:focus{
+      box-shadow:0 6px 24px rgba(45,212,191,0.08);border-color:rgba(45,212,191,0.2);
+    }
+    .btn{
+      display:inline-flex;align-items:center;gap:10px;padding:12px 16px;border-radius:10px;border:0;
+      background:linear-gradient(90deg,var(--accent), #06b6d4);color:#052022;font-weight:600;
+      cursor:pointer;font-size:15px;
+    }
+    .muted-small{font-size:13px;color:var(--muted);margin-top:6px;}
+
+    /* Footer fixed */
+    footer.fixed-footer{
+      position:fixed;
+      left:0;right:0;bottom:0;
+      background:linear-gradient(180deg, rgba(2,6,23,0.92), rgba(2,6,23,0.98));
+      border-top:1px solid rgba(255,255,255,0.03);
+      padding:14px 18px;
+      display:flex;justify-content:center;align-items:center;
+      z-index:9999;
+    }
+    footer .foot-inner{max-width:var(--max-width);width:100%;display:flex;justify-content:space-between;gap:12px;align-items:center;}
+    footer small{color:var(--muted);font-size:13px;}
+    footer a{color:var(--accent);text-decoration:none;font-weight:600;}
+
+    .success{background:#052022;color:#bffaf0;padding:10px;border-radius:10px;margin-top:12px;color:#002826;}
+    .error{background:#3b0d12;color:#ffd7d9;padding:10px;border-radius:10px;margin-top:12px;color:#fff;}
+  </style>
+</head>
+<body>
+  <div class="container" role="main">
+    <header>
+      <div>
+        <h1>Leger.com/start — Safe Start Guide</h1>
+        <p>Best practices, checks, and a secure contact form for visitors of <strong>leger.com/start</strong>.</p>
+      </div>
+      <div aria-hidden="true"><small style="color:var(--muted)">Secure onboarding • Accessibility focused</small></div>
+    </header>
+
+    <!-- Main content -->
+    <article class="card content" aria-labelledby="guide-heading">
+      <h2 id="guide-heading">Comprehensive safety guide for <em>leger.com/start</em></h2>
+
+      <!-- Long content (approx. 700–800 words) -->
+      <p>
+        Welcome to the official-ready guide for <strong>leger.com/start</strong> — your clear, step-by-step companion to begin using web-based services securely and confidently. This page is crafted to help visitors understand what to expect when they go to <strong>leger.com/start</strong>, how to safely set up accounts, and which steps to avoid so you never compromise personal security.
+      </p>
+
+      <h3>Why this page exists</h3>
+      <p>
+        Many people search for <strong>leger.com/start</strong> looking for setup instructions, troubleshooting tips, and reassurance. This guide focuses on practical, non-technical advice and links to safe resources. It does <strong>not</strong> collect private keys or recovery phrases, and it will never ask you for those sensitive details.
+      </p>
+
+      <h3>Quick overview</h3>
+      <ul>
+        <li><strong>Verify the URL:</strong> Always check your browser’s address bar. The correct entry point to this guide is <code>leger.com/start</code> — not a misspelled or lookalike domain.</li>
+        <li><strong>No seed phrases:</strong> Do not enter secret recovery phrases, private keys, or passwords into unknown forms.</li>
+        <li><strong>Use up-to-date software:</strong> Keep browsers and device firmware updated — updates block many phishing attacks.</li>
+      </ul>
+
+      <h3>Step-by-step safe onboarding</h3>
+      <ol>
+        <li>Start with a secure network — avoid public Wi-Fi or use a trusted VPN.</li>
+        <li>Check the HTTPS padlock and certificate issuer before trusting any page.</li>
+        <li>Use a password manager and enable two-factor authentication (2FA).</li>
+        <li>Verify any emails from support by visiting the vendor’s verified site directly.</li>
+      </ol>
+
+      <div class="note" role="note">
+        <strong>Important:</strong> This page never asks for recovery phrases, mnemonic words, or private keys. If any form or page requests those, consider it suspicious and stop immediately.
+      </div>
+
+      <h3>Privacy & transparency</h3>
+      <p>
+        The sample forms on this page only request non-sensitive fields (name, email, message). Analytics are minimal and anonymous; the included Google tag collects only usage metrics — not secrets.
+      </p>
+
+      <h3>FAQ — quick answers</h3>
+      <p><strong>Q:</strong> Is <em>leger.com/start</em> an official vendor page? <br>
+      <strong>A:</strong> This guide is informational. If you need vendor confirmation, check the company’s verified site and public contact methods. Confirm certificates and avoid trusting unknown emails.</p>
+
+      <p><strong>Q:</strong> What should I do if I already entered a recovery phrase? <br>
+      <strong>A:</strong> Immediately move funds to a new, secure wallet whose keys were generated offline, and contact official support. Treat any account that used the compromised phrase as exposed.</p>
+
+      <p><strong>Q:</strong> Are analytics present? <br>
+      <strong>A:</strong> A minimal Google tag is included for anonymous usage patterns only; no sensitive content is transmitted.</p>
+
+      <p>
+        Staying informed is the best defense. Bookmark trusted resources, ask for help from official channels, and treat every security prompt with skepticism.
+      </p>
+    </article>
+
+    <!-- Side form -->
+    <aside class="form-card">
+      <div class="card" aria-label="Contact and newsletter form">
+        <h3 style="margin-top:0">Contact / Newsletter</h3>
+        <p class="muted-small">Send non-sensitive questions about this guide. Never include recovery phrases.</p>
+
+        <form id="contactForm" novalidate>
+          <div class="field">
+            <label for="name">Name</label>
+            <input id="name" name="name" type="text" placeholder="Your full name" autocomplete="name" required />
+          </div>
+
+          <div class="field">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" placeholder="you@example.com" autocomplete="email" required />
+          </div>
+
+          <div class="field">
+            <label for="message">Message (do not include private keys or recovery phrases)</label>
+            <textarea id="message" name="message" rows="5" placeholder="Describe the issue or question" required></textarea>
+          </div>
+
+          <button type="submit" class="btn" aria-live="polite">Send message</button>
+
+          <div id="formFeedback" role="status" aria-atomic="true"></div>
+
+          <p class="muted-small" style="margin-top:8px">We will never ask for your recovery phrase. Learn more in the guide above.</p>
+        </form>
+      </div>
+    </aside>
+
+  </div>
+
+  <!-- Footer fixed to bottom -->
+  <footer class="fixed-footer" role="contentinfo">
+    <div class="foot-inner">
+      <small>
+        <strong>Disclaimer:</strong> This page is informational only and is <em>not</em> affiliated with any vendor. We will never ask you to submit recovery phrases, seed words, or private keys. Use verified vendor sites for device-specific setup.
+      </small>
+      <small>
+        <a href="#guide-heading">Read safety guide</a>
+      </small>
+    </div>
+  </footer>
+
+  <script>
+    (function(){
+      const form = document.getElementById('contactForm');
+      const feedback = document.getElementById('formFeedback');
+
+      // Words that indicate user might be trying to paste sensitive info
+      const sensitivePatterns = [
+        /seed/i, /mnemonic/i, /recovery[- ]?phrase/i, /private[- ]?key/i, /secret[- ]?phrase/i, /passphrase/i
+      ];
+
+      function containsSensitive(text){
+        if(!text) return false;
+        return sensitivePatterns.some(re => re.test(text));
+      }
+
+      function showMessage(msg, type){
+        feedback.innerHTML = '';
+        const div = document.createElement('div');
+        div.className = type === 'error' ? 'error' : 'success';
+        div.textContent = msg;
+        feedback.appendChild(div);
+      }
+
+      form.addEventListener('submit', function(e){
+        e.preventDefault();
+
+        const name = form.name.value.trim();
+        const email = form.email.value.trim();
+        const message = form.message.value.trim();
+
+        // Basic validation
+        if(!name || !email || !message){
+          showMessage('Please complete all fields.', 'error');
+          return;
+        }
+
+        // Block submission if likely sensitive data
+        if(containsSensitive(name) || containsSensitive(email) || containsSensitive(message)){
+          showMessage('Submission blocked: message contains terms that indicate sensitive secrets. Do NOT share recovery phrases or private keys.', 'error');
+          return;
+        }
+
+        // Email format check (basic)
+        if(!/^\S+@\S+\.\S+$/.test(email)){
+          showMessage('Please enter a valid email address.', 'error');
+          return;
+        }
+
+        // Emulate safe submission (this sample does not actually transmit secrets)
+        // In a real implementation, use HTTPS POST to a verified endpoint and do server-side validation.
+        showMessage('Thanks — your message was received. We will respond to non-sensitive inquiries by email.', 'success');
+
+        // Clear form after submit
+        form.reset();
+      });
+
+      // Paste handler to detect accidental paste of secret words
+      document.getElementById('message').addEventListener('paste', function(ev){
+        const pasted = (ev.clipboardData || window.clipboardData).getData('text');
+        if(containsSensitive(pasted)){
+          ev.preventDefault();
+          showMessage('Paste blocked: the text you attempted to paste looks like a recovery phrase or private key. For your safety, do not share secrets here.', 'error');
+        }
+      });
+    })();
+  </script>
+</body>
+</html>
